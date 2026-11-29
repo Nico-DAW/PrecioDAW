@@ -1,0 +1,13 @@
+# Dependencias y artefactos generados
+node_modules/
+dist/
+docs/api/
+
+# Entorno y secretos
+.env
+.env.*
+!.env.example
+
+# Registros y temporales
+*.log
+npm-debug.log*
