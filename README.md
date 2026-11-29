@@ -20,6 +20,7 @@ Proyecto mínimo en JavaScript con funciones auxiliares para calcular importes c
 
 3. En la raíz del proyecto instalar dependencias. El proyecto requiere documentar. En este caso lo haremos con JSDoc:
    ```bash
+   npm init -y
    npm install --save-dev jsdoc
    npx jsdoc src/precios.js -d docs
    ```
