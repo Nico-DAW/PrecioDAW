@@ -1,5 +1,41 @@
 {
   "devDependencies": {
     "jsdoc": "^4.0.5"
-  }
+  },
+  "name": "proyectoprecios",
+  "description": "Proyecto mínimo en JavaScript con funciones auxiliares para calcular importes con impuestos y descuentos.",
+  "version": "1.0.0",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "dependencies": {
+    "argparse": "^2.0.1",
+    "bluebird": "^3.7.2",
+    "graceful-fs": "^4.2.12",
+    "linkify-it": "^5.0.2",
+    "catharsis": "^0.9.0",
+    "entities": "^4.5.0",
+    "lodash": "^4.18.1",
+    "klaw": "^3.0.0",
+    "escape-string-regexp": "^2.0.0",
+    "js2xmlparser": "^4.0.2",
+    "mkdirp": "^1.0.4",
+    "xmlcreate": "^2.0.4",
+    "markdown-it": "^14.3.3",
+    "marked": "^4.3.0",
+    "uc.micro": "^2.1.0",
+    "strip-json-comments": "^3.1.1",
+    "punycode.js": "^2.3.1",
+    "mdurl": "^2.1.0",
+    "markdown-it-anchor": "^8.6.7",
+    "requizzle": "^0.2.4",
+    "underscore": "^1.13.8"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
 }
