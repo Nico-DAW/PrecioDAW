@@ -18,7 +18,7 @@ function redondearDosDecimales(valor) {
  * @returns {number} Importe total redondeado a dos decimales.
  * @throws {RangeError} Si el importe base o el impuesto son negativos.
  */
-function calcularConImpuestos(base, iva = 21) {
+function calcularConImpuestos(base, iva = 5) {
   if (base < 0 || iva < 0) {
     throw new RangeError('El importe base y el impuesto no pueden ser negativos');
   }
