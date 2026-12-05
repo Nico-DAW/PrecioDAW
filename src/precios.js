@@ -11,6 +11,7 @@ function redondearDosDecimales(valor) {
   return Math.round((valor + Number.EPSILON) * 100) / 100;
 }
 //Primer cambio
+//Segundo cambio
 /**
  * Calcula el precio final aplicando un porcentaje de impuestos.
  * @param {number} base Importe base sin impuestos.
