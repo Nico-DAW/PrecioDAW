@@ -12,6 +12,7 @@ function redondearDosDecimales(valor) {
 }
 //Primer cambio
 //Segundo cambio
+//Aqui metemos un cambio  buscando conflicto
 /**
  * Calcula el precio final aplicando un porcentaje de impuestos.
  * @param {number} base Importe base sin impuestos.
