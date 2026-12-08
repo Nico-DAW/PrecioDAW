@@ -9,7 +9,8 @@ Proyecto mínimo en JavaScript con funciones auxiliares para calcular importes c
 
 ## Instalación
 1. Instalación de Node y npm: 
-   ```sudo apt install -y nodejs npm
+   ```bash
+   sudo apt install -y nodejs npm
    ```
 
 2. Clonar el repositorio:
